@@ -1,0 +1,7 @@
+Django==3.2.19
+djangorestframework==3.15.1
+django-crontab==0.7.1
+textblob==0.17.1
+nltk==3.6.7
+PyMySQL>=1.0.2
+
